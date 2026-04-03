@@ -1,0 +1,4 @@
+[core]
+    remote = gcs-remote
+['remote "gcs-remote"']
+    url = gs://dvc-iris-remote-decoded-tesla-492216-s5
